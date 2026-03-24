@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sera CV | سيرة ذاتية احترافية متوافقة مع ATS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--main:#0f172a;
+--accent:#2563eb;
+--bg:#f8fafc;
+--card:#ffffff;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Cairo',sans-serif;
+background:linear-gradient(135deg,#eef2ff,#f8fafc);
+color:#1e293b;
+}
+
+/* ===== HEADER ===== */
+header{
+background:linear-gradient(135deg,#020617,#1e3a8a);
+color:#fff;
+padding:80px 20px;
+text-align:center;
+border-radius:0 0 50px 50px;
+}
+
+.brand{
+font-size:52px;
+font-weight:bold;
+letter-spacing:3px;
+margin-bottom:15px;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+max-width:1200px;
+margin:-50px auto 50px;
+padding:20px;
+}
+
+/* ===== CARDS ===== */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--card);
+border-radius:20px;
+padding:30px 25px;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card.featured{
+border:3px solid var(--accent);
+position:relative;
+}
+
+.card.featured::before{
+content:"الأكثر طلباً";
+position:absolute;
+top:-14px;
+right:25px;
+background:var(--accent);
+color:#fff;
+padding:4px 18px;
+border-radius:25px;
+font-size:13px;
+}
+
+.price{
+font-size:34px;
+font-weight:bold;
+color:var(--accent);
+margin:15px 0;
+}
+
+.card ul{
+list-style:none;
+padding:0;
+line-height:2;
+}
+
+.card ul li::before{
+content:"✔ ";
+color:#16a34a;
+font-weight:bold;
+}
+
+/* ===== BUTTON ===== */
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:15px;
+background:linear-gradient(135deg,#2563eb,#1e40af);
+color:#fff;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* ===== PAYMENT ===== */
+.payment{
+margin-top:40px;
+background:#fff;
+border-radius:22px;
+padding:30px;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.WhatsApp-link{
+display:block;
+margin-top:20px;
+background:#095224;
+color:#fff;
+padding:15px;
+border-radius:14px;
+text-align:center;
+font-weight:bold;
+text-decoration:none;
+}
+
+/* ===== MODAL ===== */
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.7);
+z-index:1000;
+}
+
+.modal-content{
+background:#fff;
+max-width:650px;
+margin:40px auto;
+border-radius:22px;
+padding:30px;
+position:relative;
+}
+
+.close-modal{
+position:absolute;
+left:20px;
+top:15px;
+font-size:28px;
+cursor:pointer;
+}
+
+input,textarea{
+width:100%;
+padding:14px;
+border-radius:12px;
+border:2px solid #e5e7eb;
+margin-bottom:12px;
+font-family:'Cairo';
+}
+
+input:focus,textarea:focus{
+border-color:var(--accent);
+outline:none;
+}
+
+/* ===== FOOTER ===== */
+footer{
+text-align:center;
+padding:40px;
+color:#64748b;
+}
+
+/* 📱 MOBILE */
+@media (max-width:768px){
+
+header{
+padding:50px 15px;
+border-radius:0 0 25px 25px;
+}
+
+.brand{
+font-size:32px;
+}
+
+header h1{
+font-size:20px;
+}
+
+header p{
+font-size:14px;
+}
+
+.container{
+margin-top:-30px;
+padding:15px;
+}
+
+.card{
+padding:20px;
+}
+
+.price{
+font-size:26px;
+}
+
+button{
+font-size:16px;
+padding:12px;
+}
+
+.modal-content{
+margin:20px;
+padding:20px;
+max-height:85vh;
+overflow-y:auto;
+}
+
+input, textarea{
+font-size:14px;
+padding:12px;
+}
+
+.payment{
+padding:20px;
+}
+
+.WhatsApp-link{
+font-size:14px;
+padding:12px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="brand">Sera CV</div>
+<h1>سيرة ذاتية احترافية متوافقة مع ATS</h1>
+<p>استلم سيرتك الذاتية في اقل من 24 ساعة 🚀</p>
+</header>
+
+<div class="container">
+
+<div class="services">
+
+<div class="card featured">
+<h3>باقة الإحتراف الوظيفي</h3>
+<div class="price">EGP 400</div>
+<ul>
+<li>سيرة ذاتية ATS</li>
+<li>سيرة ذاتية عربي</li>
+<li>Cover Letter</li>
+</ul>
+<button onclick="openModal('باقة الاحتراف')">اطلب الآن</button>
+</div>
+
+<div class="card">
+<h3>CV إنجليزي</h3>
+<div class="price">EGP 200</div>
+<ul>
+<li>متوافق مع ATS</li>
+<li>تصميم عصري</li>
+<li>تسليم سريع</li>
+</ul>
+<button onclick="openModal('CV إنجليزي')">اطلب الآن</button>
+</div>
+
+<div class="card">
+<h3>CV عربي</h3>
+<div class="price">EGP 150</div>
+<ul>
+<li>تصميم أنيق</li>
+<li>مناسب للمقابلة</li>
+<li>صياغة احترافية</li>
+</ul>
+<button onclick="openModal('CV عربي')">اطلب الآن</button>
+</div>
+
+<div class="card">
+<h3>Cover Letter</h3>
+<div class="price">EGP 100</div>
+<ul>
+<li>صياغة إقناعية</li>
+<li>احترافي</li>
+<li>يزيد فرص القبول</li>
+</ul>
+<button onclick="openModal('Cover Letter')">اطلب الآن</button>
+</div>
+
+</div>
+
+<div class="payment">
+<h2>💳 معلومات الدفع</h2>
+<p><b>Vodafone Cash 🔴</b></p>
+<p>account name: Ahmed</p>
+<p>Account number: 01028371799</p>
+
+<a href="https://wa.me/966579801275" target="_blank" class="WhatsApp-link">
+📤 إرسال سكرين الدفع عبر واتساب
+</a>
+</div>
+
+</div>
+
+<!-- MODAL -->
+<div id="orderModal" class="modal">
+<div class="modal-content">
+
+<span class="close-modal" onclick="closeModal()">×</span>
+
+<h3 id="modalTitle">طلب الخدمة</h3>
+
+<input id="name" placeholder="الاسم الكامل">
+<input id="phone" placeholder="رقم الهاتف">
+<input id="email" placeholder="البريد الإلكتروني">
+<input id="education" placeholder="المؤهل الدراسي">
+<input id="courses" placeholder="الكورسات">
+<textarea id="experience" placeholder="الخبرات"></textarea>
+<textarea id="skills" placeholder="المهارات"></textarea>
+<input id="languages" placeholder="اللغات">
+<input id="notes" placeholder="ملاحظات">
+
+<button onclick="sendWhatsApp()">🚀 إرسال الطلب</button>
+
+</div>
+</div>
+
+<footer>© 2026 Sera CV</footer>
+
+<script>
+let selected="";
+
+function openModal(service){
+selected=service;
+document.getElementById("modalTitle").innerText="طلب: "+service;
+document.getElementById("orderModal").style.display="block";
+}
+
+function closeModal(){
+document.getElementById("orderModal").style.display="none";
+}
+
+function sendWhatsApp(){
+
+let msg=
+`طلب جديد 🔥
+
+الخدمة: ${selected}
+الاسم: ${name.value}
+الهاتف: ${phone.value}
+الإيميل: ${email.value}
+المؤهل: ${education.value}
+الكورسات: ${courses.value}
+الخبرات: ${experience.value}
+المهارات: ${skills.value}
+اللغات: ${languages.value}
+ملاحظات: ${notes.value}`;
+
+let url="https://wa.me/966579801275?text="+encodeURIComponent(msg);
+
+window.open(url,"_blank");
+
+closeModal();
+}
+</script>
+
+</body>
+</html>
